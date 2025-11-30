@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Currículum — Nombre Apellido</title>
+  <meta name="description" content="Currículum vitae de Nombre Apellido — Estudiante de Microinformática y Redes.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+
+      <!-- FOTO DE PERFIL -->
+      <img src="MONO.png" class="perfil" alt="Foto de perfil">
+
+      <h1>Mauricio Panduro</h1>
+      <p class="subtitle">Estudiante de Microinformática y Redes</p>
+
+      <nav class="main-nav">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#formacion">Formación</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#idiomas">Idiomas</a>
+        <a href="#intereses">Intereses</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ===== CONTENIDO ===== -->
+  <main class="container">
+
+    <section id="sobre-mi" class="card">
+      <h2>Sobre mí</h2>
+      <p>Soy estudiante de <strong>Microinformática y Redes</strong> con interés en administración de sistemas, redes y montaje de equipos. He trabajado con Linux, Windows, virtualización, Packet Tracer y herramientas como Clonezilla y Wireshark. Me gusta aprender, trabajar en equipo y resolver problemas técnicos reales.</p>
+    </section>
+
+    <section id="formacion" class="card">
+      <h2>Formación</h2>
+      <ul>
+        <li><strong>Grado Medio en Microinformática y Redes</strong> — Institut Esteve Terrades</li>
+        <li>Curso ESO</li>
+        
+      </ul>
+    </section>
+
+    <section id="experiencia" class="card">
+      <h2>Experiencia</h2>
+
+      <article>
+        <h3>Prácticas de taller (ficticio escolar)</h3>
+        <p>Diagnóstico de hardware, sustitución de piezas, reinstalación de sistemas, configuración de redes simples, copias de seguridad y restauración con herramientas de imagen.</p>
+      </article>
+
+      <article>
+        <h3>Proyectos académicos</h3>
+        <ul>
+          <li>Servidor FTP/FTPS en Windows Server con certificados.</li>
+          <li>VLANs y routing en Packet Tracer.</li>
+          <li>Este CV web en HTML y CSS desplegado en GitHub Pages.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="habilidades" class="card">
+      <h2>Habilidades</h2>
+      <ul>
+        <li>Linux básico y Windows</li>
+        <li>Redes: TCP/IP, DHCP, DNS, VLANs</li>
+        <li>VirtualBox (NAT, red interna)</li>
+        <li>Herramientas: Clonezilla, Wireshark</li>
+        <li>HTML5 + CSS</li>
+      </ul>
+    </section>
+
+    <section id="idiomas" class="card">
+      <h2>Idiomas</h2>
+      <ul>
+        <li>Español — Nativo</li>
+        <li>Catalán — Conversacional</li>
+        <li>Inglés — Básico</li>
+      </ul>
+    </section>
+
+    <section id="intereses" class="card">
+      <h2>Intereses</h2>
+      <p>Me gusta aprender sobre administración de sistemas, seguridad informática y automatización básica. También disfruto montando y reparando ordenadores, y participando en proyectos escolares de tecnología.</p>
+    </section>
+
+    <section id="contacto" class="card">
+      <h2>Contacto</h2>
+      <p>Correo: <a href="mailto:centre@exemple.edu">panduro@gmail.com</a></p>
+      <p>Teléfono: +34 623 456 789</p>
+      <p>GitHub: <a href="https://github.com/usuario" target="_blank">github.com/usuario</a></p>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Mauricio Panduro — CV para prácticas escolares.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

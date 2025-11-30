@@ -1,0 +1,70 @@
+/* ==== ESTILO GENERAL ==== */
+body {
+  font-family: Arial, sans-serif;
+  background: #388cb0;
+  color: #222;
+  margin: 0;
+}
+
+/* Contenedor estándar */
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ===== FOTO ===== */
+.perfil {
+  width: 170px;
+  height: 175px;
+  border-radius: 50%;
+  display: block;
+  margin: 45px auto;
+  object-fit: cover;
+}
+
+/* ===== HEADER ===== */
+.site-header {
+  background: rgb(79, 128, 181);
+  padding: 25px 0;
+  text-align: center;
+  border-bottom: 2px solid #ddd;
+}
+
+.main-nav {
+  margin-top: 15px;
+}
+
+.main-nav a {
+  margin: 0 8px;
+  text-decoration: none;
+  color: #25f8ff;
+  font-weight: bold;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: rgb(125, 242, 201);
+  padding: 20px;
+  margin: 18px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* Títulos */
+h1, h2 {
+  text-align: center;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  background: #25b463;
+  margin-top: 40px;
+  font-size: 14px;
+}
